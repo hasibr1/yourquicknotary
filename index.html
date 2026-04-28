@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasib Rasool | Mobile Notary & Loan Signing Agent</title>
+  <meta name="description" content="Hasib Rasool provides mobile notary and loan signing agent services in Los Angeles, California. Call or text 818-383-3970." />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #f5f5f5;
+      background: #050505;
+      line-height: 1.55;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: 0 auto;
+    }
+
+    .top-strip {
+      background: #ffffff;
+      color: #000000;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      padding: 10px 0;
+    }
+
+    .top-strip .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      background: #000000;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255,255,255,0.16);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    nav {
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      line-height: 1;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 1.35rem;
+      letter-spacing: 0.13em;
+    }
+
+    .brand span {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.72rem;
+      color: #d8d8d8;
+      letter-spacing: 0.24em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      color: #e8e8e8;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .nav-call {
+      border: 1px solid #ffffff;
+      padding: 11px 16px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 132px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: #000000;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 62%, rgba(255,255,255,1) 62%, rgba(255,255,255,1) 100%);
+      z-index: 0;
+    }
+
+    .hero::after {
+      content: "NOTARY";
+      position: absolute;
+      left: 5vw;
+      top: 80px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: clamp(5rem, 14vw, 13rem);
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.08);
+      z-index: 0;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 62fr 38fr;
+      min-height: calc(100vh - 132px);
+      align-items: center;
+      gap: 0;
+    }
+
+    .hero-left {
+      padding: 32px 56px 32px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 760px;
+    }
+
+    .kicker {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: #d7d7d7;
+      margin-bottom: 28px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      font-size: clamp(3.2rem, 7.4vw, 7.2rem);
+      font-weight: 300;
+      letter-spacing: 0.07em;
+      line-height: 0.98;
+      margin-bottom: 24px;
+    }
+
+    .hero-subtitle {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: clamp(1.05rem, 2.4vw, 1.65rem);
+      font-weight: 800;
+      margin-bottom: 40px;
+    }
+
+    .tagline {
+      font-size: clamp(1.3rem, 2.4vw, 2.1rem);
+      max-width: 760px;
+      margin-bottom: 34px;
+      color: #f7f7f7;
+    }
+
+    .tagline strong {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 900;
+    }
+
+    .conversion-line {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .availability-line {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #d9d9d9;
+      margin-bottom: 30px;
+    }
+
+    .micro-promise {
+      margin-top: 18px;
+      color: #eeeeee;
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      margin-top: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 13px 22px;
+      border-radius: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 800;
+      font-size: 0.78rem;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #000000;
+      border: 1px solid #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #dcdcdc;
+      border-color: #dcdcdc;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid #ffffff;
+    }
+
+    .btn-secondary:hover {
+      background: #ffffff;
+      color: #000000;
+      transform: translateY(-2px);
+    }
+
+    .hero-right {
+      color: #000000;
+      padding: 32px 48px 32px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      min-width: 0;
+    }
+
+    .seal {
+      align-self: center;
+      width: 128px;
+      height: 128px;
+      border: 4px solid #000000;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 900;
+      font-size: 2.5rem;
+      position: relative;
+      margin-bottom: 34px;
+    }
+
+    .seal::before,
+    .seal::after {
+      content: "";
+      position: absolute;
+      border: 2px solid #000000;
+      border-radius: 50%;
+    }
+
+    .seal::before {
+      inset: 13px;
+    }
+
+    .seal::after {
+      inset: 27px;
+    }
+
+    .side-card {
+      border-left: 1px solid #000000;
+      padding-left: 30px;
+      max-width: 430px;
+      background: #ffffff;
+    }
+
+    .side-card h2 {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      font-size: 2rem;
+      line-height: 1.05;
+      margin-bottom: 22px;
+    }
+
+    .side-card p {
+      font-size: 1.15rem;
+      color: #171717;
+      margin-bottom: 20px;
+    }
+
+    .vertical-phone {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%) rotate(-90deg);
+      transform-origin: center;
+      color: #000000;
+      font-family: Arial, Helvetica, sans-serif;
+      letter-spacing: 0.2em;
+      font-size: 0.9rem;
+      font-weight: 700;
+      z-index: 2;
+    }
+
+    section {
+      padding: 92px 0;
+      background: #050505;
+    }
+
+    .white-section {
+      background: #ffffff;
+      color: #000000;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 44px;
+    }
+
+    .section-number {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #9ca3af;
+      margin-bottom: 12px;
+    }
+
+    .white-section .section-number {
+      color: #666666;
+    }
+
+    h2 {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: clamp(2.2rem, 5vw, 4.8rem);
+      font-weight: 300;
+      line-height: 1;
+    }
+
+    .section-copy {
+      max-width: 470px;
+      color: #cfcfcf;
+      font-size: 1.05rem;
+    }
+
+    .white-section .section-copy {
+      color: #333333;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .white-section .grid-3 {
+      background: #000000;
+      border: 1px solid #000000;
+    }
+
+    .panel {
+      background: #050505;
+      padding: 34px;
+      min-height: 250px;
+    }
+
+    .white-section .panel {
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    .panel p,
+    .panel li {
+      color: #d2d2d2;
+      font-size: 1.02rem;
+    }
+
+    .white-section .panel p,
+    .white-section .panel li {
+      color: #222222;
+    }
+
+    .panel ul {
+      padding-left: 18px;
+    }
+
+    .panel li {
+      margin-bottom: 10px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .large-text {
+      font-size: clamp(1.6rem, 3vw, 2.6rem);
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .white-section .large-text {
+      color: #000000;
+    }
+
+    .info-list {
+      border-top: 1px solid rgba(255,255,255,0.24);
+    }
+
+    .white-section .info-list {
+      border-top: 1px solid #000000;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 28px;
+      border-bottom: 1px solid rgba(255,255,255,0.24);
+      padding: 22px 0;
+    }
+
+    .white-section .info-row {
+      border-bottom: 1px solid #000000;
+    }
+
+    .info-row strong {
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.82rem;
+    }
+
+    .info-row span {
+      color: #d0d0d0;
+    }
+
+    .white-section .info-row span {
+      color: #222222;
+    }
+
+    .quote-box {
+      border: 1px solid #ffffff;
+      padding: 46px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .quote-box h2 {
+      font-size: clamp(2rem, 5vw, 5.2rem);
+    }
+
+    .quote-box p {
+      color: #d7d7d7;
+      margin-top: 18px;
+      max-width: 700px;
+    }
+
+    .contact-section {
+      background: #ffffff;
+      color: #000000;
+      padding-bottom: 110px;
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1px;
+      background: #000000;
+      border: 1px solid #000000;
+    }
+
+    .contact-main,
+    .contact-details {
+      background: #ffffff;
+      padding: 44px;
+    }
+
+    .contact-main h2 {
+      margin-bottom: 28px;
+    }
+
+    .contact-main p {
+      font-size: 1.18rem;
+      max-width: 620px;
+      color: #222222;
+    }
+
+    .contact-details p {
+      padding: 16px 0;
+      border-bottom: 1px solid #000000;
+      font-size: 1.1rem;
+    }
+
+    .contact-details strong {
+      display: block;
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.75rem;
+      margin-bottom: 5px;
+    }
+
+    .disclaimer {
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: #3f3f3f;
+      max-width: 900px;
+    }
+
+    footer {
+      background: #000000;
+      color: #ffffff;
+      padding: 34px 0;
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+    }
+
+    footer .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .sticky-mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92%, 420px);
+      background: #ffffff;
+      color: #000000;
+      border: 1px solid #000000;
+      text-align: center;
+      padding: 14px 18px;
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 900;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.28);
+      z-index: 50;
+    }
+
+    @media (max-width: 900px) {
+      .top-strip .container {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        min-height: 76px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero,
+      .hero-inner,
+      .hero-right {
+        min-height: auto;
+      }
+
+      .hero::before {
+        background: linear-gradient(180deg, #000000 0%, #000000 62%, #ffffff 62%, #ffffff 100%);
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-left {
+        padding: 72px 0 56px;
+      }
+
+      .hero-right {
+        padding: 52px 0 62px;
+      }
+
+      .seal {
+        align-self: flex-start;
+        width: 118px;
+        height: 118px;
+        font-size: 2.2rem;
+      }
+
+      .side-card {
+        border-left: none;
+        border-top: 1px solid #000000;
+        padding-left: 0;
+        padding-top: 26px;
+      }
+
+      .vertical-phone {
+        display: none;
+      }
+
+      .section-heading,
+      .split,
+      .contact-card,
+      .quote-box {
+        grid-template-columns: 1fr;
+        display: grid;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .info-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .contact-main,
+      .contact-details,
+      .quote-box,
+      .panel {
+        padding: 28px;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .sticky-mobile-cta {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container">
+      <span>Los Angeles, California</span>
+      <span>818.383.3970</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#top" aria-label="Hasib Rasool home">
+          <strong>Hasib Rasool</strong>
+          <span>Mobile Notary | Loan Signing Agent</span>
+        </a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#documents">Documents</a>
+          <a href="#areas">Areas</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-call" href="tel:+18183833970">Call</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="kicker">Mobile Notary | Loan Signing Agent</div>
+          <h1>Notary<br>Public</h1>
+          
+          
+          <p class="conversion-line">Los Angeles Mobile Notary • Same-Day Appointments Available</p>
+          <p class="availability-line">Available today — call or text now</p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="tel:+18183833970">Call 818.383.3970</a>
+            <a class="btn btn-secondary" href="sms:+18183833970">Text Availability</a>
+            <a class="btn btn-secondary" href="mailto:hasibmobilenotary@gmail.com?subject=Notary%20Appointment%20Request&body=Hi%20Hasib%2C%0A%0AI%20need%20a%20notary%20appointment.%0A%0ACity%3A%20%0ADocument%20type%3A%20%0ANumber%20of%20signers%3A%20%0APreferred%20date%2Ftime%3A%20%0A%0AThank%20you.">Email Hasib</a>
+          </div>
+          <p class="micro-promise">I come to you — home, office, hospital, escrow office, or public location.</p>
+        </div>
+
+        <div class="hero-right">
+          <div class="seal">§</div>
+          <div class="side-card">
+            <h2>Hasib Rasool</h2>
+            <p>Professional, reliable mobile notary appointments for individuals, families, businesses, real estate professionals, escrow offices, and loan signing needs.</p>
+            <p><strong>Serving Los Angeles with convenient travel to your location.</strong></p>
+            <a class="btn btn-primary" href="mailto:hasibmobilenotary@gmail.com?subject=Notary%20Appointment%20Request&body=Hi%20Hasib%2C%0A%0AI%20need%20a%20notary%20appointment.%0A%0ACity%3A%20%0ADocument%20type%3A%20%0ANumber%20of%20signers%3A%20%0APreferred%20date%2Ftime%3A%20%0A%0AThank%20you.">Email Hasib</a>
+          </div>
+        </div>
+      </div>
+      <div class="vertical-phone">818.383.3970</div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="section-number">01 / Services</div>
+            <h2>What I Do</h2>
+          </div>
+          <p class="section-copy">Professional, reliable, and appointment-based mobile notary service. Clear pricing, fast contact, and local availability matter most when someone needs a notary now.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <h3>Mobile Notary</h3>
+            <p>Convenient notarizations at your home, office, care facility, hospital, coffee shop, escrow office, or agreed public location.</p>
+          </div>
+          <div class="panel">
+            <h3>Loan Signing Agent</h3>
+            <p>Signing appointment support for refinance, purchase, seller, HELOC, and other real estate document packages.</p>
+          </div>
+          <div class="panel">
+            <h3>Business Clients</h3>
+            <p>Support for escrow offices, real estate agents, law offices, insurance agencies, care facilities, and local businesses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents" class="white-section">
+      <div class="container split">
+        <div>
+          <div class="section-number">02 / Documents</div>
+          <h2>Common Documents</h2>
+          <p class="large-text">Need a document notarized? Call or text the document type, city, number of signers, and preferred time.</p>
+        </div>
+
+        <div class="info-list">
+          <div class="info-row">
+            <strong>General</strong>
+            <span>Acknowledgments, jurats, affidavits, declarations, authorization forms, and permission forms.</span>
+          </div>
+          <div class="info-row">
+            <strong>Estate</strong>
+            <span>Power of attorney, trust documents, estate documents, and related signing needs.</span>
+          </div>
+          <div class="info-row">
+            <strong>Real Estate</strong>
+            <span>Escrow documents, seller packages, refinance packages, HELOC packages, and loan signing appointments.</span>
+          </div>
+          <div class="info-row">
+            <strong>Bring</strong>
+            <span>Valid government-issued photo ID, the complete document, all required signers, and any required witnesses.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="section-number">03 / Service Area</div>
+            <h2>Los Angeles</h2>
+          </div>
+          <p class="section-copy">Mobile notary service in Los Angeles, California, with availability in the San Fernando Valley and nearby areas by appointment.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <h3>West Valley</h3>
+            <p>Woodland Hills, Calabasas, Tarzana, Encino, Canoga Park, Winnetka, West Hills.</p>
+          </div>
+          <div class="panel">
+            <h3>Central Valley</h3>
+            <p>Sherman Oaks, Studio City, Van Nuys, Reseda, Northridge, Lake Balboa.</p>
+          </div>
+          <div class="panel">
+            <h3>Nearby Areas</h3>
+            <p>Los Angeles and surrounding areas by appointment. Travel fees may vary by distance, timing, and urgency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="white-section">
+      <div class="container split">
+        <div>
+          <div class="section-number">04 / Booking</div>
+          <h2>Before We Meet</h2>
+        </div>
+        <div class="info-list">
+          <div class="info-row">
+            <strong>Do Not Sign Early</strong>
+            <span>Many notarizations must be signed in front of the notary. Wait unless you were specifically instructed otherwise.</span>
+          </div>
+          <div class="info-row">
+            <strong>Identification</strong>
+            <span>Have a valid government-issued photo ID ready for each signer.</span>
+          </div>
+          <div class="info-row">
+            <strong>Quote</strong>
+            <span>For the fastest quote, text your city, document type, number of signers, and preferred appointment time.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="quote-box">
+          <div>
+            <div class="section-number">Ready</div>
+            <h2>Need A Notary?</h2>
+            <p>Call or text Hasib Rasool for availability, pricing, and scheduling.</p>
+          </div>
+          <a class="btn btn-primary" href="tel:+18183833970">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-main">
+            <div class="section-number">05 / Contact</div>
+            <h2>Hasib Rasool</h2>
+            <p>Mobile Notary & Loan Signing Agent based in Los Angeles, California. Reach out with your document type, location, number of signers, and requested appointment time.</p>
+          </div>
+          <div class="contact-details">
+            <p><strong>Phone</strong><a href="tel:+18183833970">818.383.3970</a></p>
+            <p><strong>Email</strong><a href="mailto:hasibmobilenotary@gmail.com?subject=Notary%20Appointment%20Request&body=Hi%20Hasib%2C%0A%0AI%20need%20a%20notary%20appointment.%0A%0ACity%3A%20%0ADocument%20type%3A%20%0ANumber%20of%20signers%3A%20%0APreferred%20date%2Ftime%3A%20%0A%0AThank%20you.">hasibmobilenotary@gmail.com</a></p>
+            <p><strong>Location</strong>Los Angeles, California</p>
+            <p><strong>Service</strong>Mobile Notary | Loan Signing Agent</p>
+          </div>
+        </div>
+        <p class="disclaimer">Notary services do not include legal advice. I am not an attorney and cannot explain, draft, or select legal documents for you.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Hasib Rasool</span>
+      <span>Mobile Notary | Loan Signing Agent</span>
+    </div>
+  </footer>
+
+  <a class="sticky-mobile-cta" href="tel:+18183833970">Call 818.383.3970</a>
+</body>
+</html>
